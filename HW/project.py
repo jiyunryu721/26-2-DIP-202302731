@@ -1,12 +1,4 @@
 # -*- coding: utf-8 -*-
-"""발진성 피부 질환 감별 보조 시스템 (Streamlit) - v3
-- 이미지: (선택) 보정 -> 병변 추출(LAB/HSV) -> HSV 색상 분석 -> model.pt(ResNet18) 로 6종 분류
-- 문진: 나윤님 체크리스트(xlsx) 의 선택지별 가중치 + 시사 질환 -> 확률 보정
-- model.pt 가 없으면 '임시값' 으로 동작 (앱이 깨지지 않음)
-
-저장소 구성: app.py / model.pt / requirements.txt
-requirements.txt: streamlit, numpy, pandas, pillow, opencv-python-headless, torch, torchvision
-"""
 import os
 import numpy as np
 import pandas as pd
