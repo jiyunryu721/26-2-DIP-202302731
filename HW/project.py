@@ -535,7 +535,7 @@ with st.sidebar:
     seg_space = st.selectbox(
         "붉은기 계산 색공간",
         ["LAB", "HSV"],
-        help="LAB: 병변이 주변 피부보다 붉게 도드라져 보일 때 사용해 보세요. "
+        help="LAB: 병변이 주변 피부보다 붉게 도드라져 보일 때 사용해 보세요. \n"
              "HSV: 병변의 색과 색의 정도가 주변 피부와 다르게 보일 때 사용해 보세요."
     )
     st.divider()
@@ -642,7 +642,7 @@ with tab3:
                     st.warning(ALERT_CODES[ch["code"]])
 
         st.warning("본 결과는 진단이 아니며, 증상이 지속·악화되면 의료진의 진료를 받으세요.")
-        st.markdown("💗 **더 많은 정보를 공유하고 싶다면 챗지피티를 이용해보세요옹~~**")
+        st.markdown("💗 **더 많은 정보를 공유하고 싶다면 챗지피티를 이용해보세용~!**")
         st.markdown("[ChatGPT 이용하기](https://chatgpt.com/)")
 
         # 상세 수치와 채널 이미지는 분석 결과의 가장 아래에서 선택적으로 확인
