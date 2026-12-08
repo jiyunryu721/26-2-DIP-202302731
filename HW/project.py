@@ -599,8 +599,7 @@ with tab3:
             st.table(pd.DataFrame({"문진 점수 S": [round(S[c], 2) for c in CLASSES],
                                    "확률 배수": [round(mult[c], 2) for c in CLASSES]},
                                   index=[CLASSES[c] for c in CLASSES]))
-            st.caption("가중치 출처: 나윤님 체크리스트(가중치_산정). 히트맵 값은 노트북에 직접 입력한 값이고 SD·체부백선 초록은 수집되지 않아 "
-                       "논문 통계로 검증된 값이 아닙니다. 점수→배수 변환(BETA, 상한)은 임시 설정입니다.")
+        
             picked = collect_selected_choices(selected)
             nonspec = [(q, ch) for q, ch in picked if not ch["diseases"] and ch["weight"] > 0]
             if nonspec:
