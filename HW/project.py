@@ -21,8 +21,12 @@ except ImportError:
 
 # ==================================================================
 # 설정
-# ==================================================================
-MODEL_PATH = "model.pt"
+# 현재 실행 중인 project.py가 위치한 폴더
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+# project.py와 같은 폴더에 있는 model.pt
+MODEL_PATH = os.path.join(BASE_DIR, "model.pt")
+
 LOW_CONF_TOP = 0.50      # 1위 확률이 이보다 낮으면 경고
 LOW_CONF_MARGIN = 0.10   # 1위-2위 차이가 이보다 작으면 경고
 
