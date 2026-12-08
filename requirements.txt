@@ -1,9 +1,0 @@
-streamlit
-numpy
-pandas
-pillow
-scipy
-scikit-image
-opencv-python-headless
-torch
-torchvision
