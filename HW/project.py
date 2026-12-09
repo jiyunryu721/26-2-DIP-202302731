@@ -653,11 +653,11 @@ elif page == 2:
     # 다음은 왼쪽, 이전은 요청한 위치인 오른쪽 맨 아래에 배치합니다.
     next_col, back_col = st.columns(2)
     next_col.button(
-        "다음 →", type="primary", use_container_width=True,
+        "다음 →", use_container_width=True,
         on_click=go_to_page, args=(3,)
     )
     back_col.button(
-        "← 이전", use_container_width=True,
+        "← 이전", type="primary", use_container_width=True,
         on_click=go_to_page, args=(1,)
     )
 
@@ -781,13 +781,3 @@ elif page == 3:
                         caption="V (명도)", use_container_width=True, clamp=True
                     )
 
-    st.divider()
-    bottom_back_col, bottom_photo_col = st.columns(2)
-    bottom_back_col.button(
-        "← ② 문진 수정", use_container_width=True,
-        on_click=go_to_page, args=(2,), key="page3_back_bottom"
-    )
-    bottom_photo_col.button(
-        "← ① 사진 다시 선택", use_container_width=True,
-        on_click=go_to_page, args=(1,), key="page3_photo_bottom"
-    )
