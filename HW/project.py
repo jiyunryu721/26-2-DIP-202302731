@@ -640,17 +640,7 @@ elif page == 2:
 
 elif page == 3:
     st.subheader("③ 분석 결과")
-
-    nav_back_col, nav_photo_col = st.columns(2)
-    nav_back_col.button(
-        "← ② 문진 수정", use_container_width=True,
-        on_click=go_to_page, args=(2,), key="page3_back_top"
-    )
-    nav_photo_col.button(
-        "← ① 사진 다시 선택", use_container_width=True,
-        on_click=go_to_page, args=(1,), key="page3_photo_top"
-    )
-
+    
     selected = {}
     for sec in SECTIONS:
         for q in sec["questions"]:
