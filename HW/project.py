@@ -651,18 +651,16 @@ elif page == 2:
     st.divider()
     back_col, next_col = st.columns(2)
     next_col.button(
-        "다음 →", use_container_width=True,
+        "다음 →", type="primary", use_container_width=True,
         on_click=go_to_page, args=(3,)
     )
     back_col.button(
-        "← 이전", type="primary", use_container_width=True,
+        "← 이전", use_container_width=True,
         on_click=go_to_page, args=(1,)
     )
 
 elif page == 3:
     st.subheader("③ 분석 결과")
-
-    # 결과가 길어져도 바로 이전 단계로 이동할 수 있도록 상단에 이동 버튼을 둡니다.
     nav_back_col, nav_photo_col = st.columns(2)
     nav_back_col.button(
         "← ② 문진 수정", use_container_width=True,
@@ -673,7 +671,6 @@ elif page == 3:
         on_click=go_to_page, args=(1,), key="page3_photo_top"
     )
 
-    # 문진 응답은 페이지 이동 후에도 session_state에서 다시 불러옵니다.
     selected = {}
     for sec in SECTIONS:
         for q in sec["questions"]:
