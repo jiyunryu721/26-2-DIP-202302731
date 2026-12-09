@@ -624,7 +624,7 @@ elif page == 2:
     st.subheader("건강 상태 및 병력")
     st.caption(
         "선택한 건강 상태에 따라 관련 주의사항을 표시하며, 일부 항목은 문진 보정 점수에도 참고 정보로 반영됩니다. "
-        "이 가중치는 임상적으로 검증된 진단 기준이 아닌 실험적 설정입니다."
+        "이 가중치는 임상적으로 검증된 진단 기준이 아님을 알려드립니다."
     )
     health_options = list(HEALTH_ALERTS.keys())
     st.multiselect(
@@ -632,12 +632,7 @@ elif page == 2:
         health_options,
         key="health_status_checklist"
     )
-    st.caption(
-        "당뇨병·면역저하 또는 면역억제 치료·장기간 경구 스테로이드 복용은 "
-        "체부백선(TC)과 지루성 피부염(SD)의 문진 점수에 각각 0.25를 더합니다. "
-        "여러 항목을 선택해도 중복 가산하지 않습니다."
-    )
-    st.caption("선택 사항이며, 해당 사항이 없다면 비워 두셔도 됩니다.")
+    st.caption("문진 정보 입력은 선택 사항이며, 해당 사항이 없다면 비워 두셔도 됩니다.")
 
     selected = {}
     for sec in SECTIONS:
