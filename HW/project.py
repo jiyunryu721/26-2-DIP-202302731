@@ -639,7 +639,6 @@ elif page == 2:
     )
     st.caption("선택 사항이며, 해당 사항이 없다면 비워 두셔도 됩니다.")
 
-    # 페이지를 이동해도 선택한 문진 응답은 session_state에 보존됩니다.
     selected = {}
     for sec in SECTIONS:
         for q in sec["questions"]:
@@ -650,8 +649,7 @@ elif page == 2:
                 selected[q["id"]] = [value] if value else []
 
     st.divider()
-    # 다음은 왼쪽, 이전은 요청한 위치인 오른쪽 맨 아래에 배치합니다.
-    next_col, back_col = st.columns(2)
+    back_col, next_col = st.columns(2)
     next_col.button(
         "다음 →", use_container_width=True,
         on_click=go_to_page, args=(3,)
